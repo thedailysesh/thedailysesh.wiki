@@ -14,7 +14,7 @@ In terms of aesthetics, beaker bongs are available in different shape and sizes.
   
 **Straight Tube Bongs**
 
-As the name implies, the **[straight tube bong](https://www.thedailysesh.com/collections/straight-tubed-bongs)**s are made of straight glass. These glass bongs are the most classic of all bongs. People suggest that the straight tube bong is much older than the beaker bong. Some suggest that the word bong is actually derived from “baung”, a Thai word meaning a cylindrical tube made from bamboo. Whichever the case, most people use a straight tube. When we think of glass bongs, the straight tube comes to mind.
+As the name implies, the **[straight tube bong](https://www.thedailysesh.com/collections/straight-tubed-bongs)** are made of straight glass. These glass bongs are the most classic of all bongs. People suggest that the straight tube bong is much older than the beaker bong. Some suggest that the word bong is actually derived from “baung”, a Thai word meaning a cylindrical tube made from bamboo. Whichever the case, most people use a straight tube. When we think of glass bongs, the straight tube comes to mind.
 
 The straight tube might not be as aesthetically appealing as the beaker bong; however, it is a simple to use and highly efficient. With little effort, the chamber of the straight tube fills with smoke. As the chamber of the straight tube is uniform throughout, the hit is controlled. A beginner would especially enjoy smoking with the straight tube. 
 
